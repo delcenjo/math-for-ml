@@ -20,13 +20,21 @@ video first, then read.
 
 ## Progress
 
-- [ ] 01 Linear algebra
-- [ ] 02 Analytic geometry
-- [ ] 03 Matrix decompositions
-- [ ] 04 Vector calculus
-- [ ] 05 Probability and distributions
-- [ ] 06 Continuous optimization
-- [ ] 07 Machine learning applications (regression, PCA, density estimation, SVM)
+Part I: Mathematical foundations
+- [ ] 01 Introduction and motivation
+- [ ] 02 Linear algebra
+- [ ] 03 Analytic geometry
+- [ ] 04 Matrix decompositions
+- [ ] 05 Vector calculus
+- [ ] 06 Probability and distributions
+- [ ] 07 Continuous optimization
+
+Part II: Central machine learning problems
+- [ ] 08 When models meet data
+- [ ] 09 Linear regression
+- [ ] 10 Dimensionality reduction with PCA
+- [ ] 11 Density estimation with Gaussian mixture models
+- [ ] 12 Classification with support vector machines
 
 ## Layout
 
